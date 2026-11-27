@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="uz-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zokirjon Ismadiyorov — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Asosiy menyu">
+      <a href="#hero">Zokirjon Ismadiyorov</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="primary-menu" aria-expanded="false" aria-label="Menyuni ochish">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul id="primary-menu">
+        <li><a href="#about">Men haqimda</a></li>
+        <li><a href="#projects">Loyihalar</a></li>
+        <li><a href="#contact">Bog‘lanish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Zokirjon Ismadiyorov</h1>
+      <p>«Ахборотлаштириш Бош Маркази» MChJning Namangan viloyati bo‘limi boshlig‘i</p>
+      <p>IT va to‘lov tizimlari</p>
+      <a href="#contact">Bog‘lanish</a>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Men haqimda</h2>
+      <p>Men «Ахборотлаштириш Бош Маркази» MChJning Namangan viloyati bo‘limi boshlig‘iman. Faoliyatim IT va to‘lov tizimlari bilan bog‘liq.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Loyihalar</h2>
+      <div>
+        <article>
+          <h3>Vazifalar ro'yxati (To-Do)</h3>
+          <p>Node.js va Express asosidagi backend, SQLite ma’lumotlar bazasi hamda unga ulangan Android ilova.</p>
+        </article>
+        <article>
+          <h3>Snake — Android Compose</h3>
+          <p>Kotlin va Jetpack Compose’da yaratilgan Android o‘yini. Unit va Compose UI testlari muvaffaqiyatli o‘tgan.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Bog‘lanish</h2>
+      <form id="contact-form">
+        <div>
+          <label for="name">Ismingiz</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="email">Elektron pochta</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="message">Xabar</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Xabar yuborish</button>
+      </form>
+      <p id="form-status" role="status" aria-live="polite" hidden></p>
+    </section>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
